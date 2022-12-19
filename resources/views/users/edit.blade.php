@@ -5,8 +5,7 @@
             <div class="col-6 offset-3">
                 <h1 class="text-center mb-5 text-primary">Profile</h1>
                 <h3 class="text-secondary">Photo</h3>
-
-                @if ($user->photo)
+                 @if ($user->photo)
                     <img src="{{ asset('storage/images/' . $user->photo->path) }}" alt="Profile Photo" class="rounded img-fluid" width="160"height="90">
                 @endif
                 <form action="{{ route('photo.store') }}" method="POST" enctype="multipart/form-data">
